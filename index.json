@@ -151,5 +151,9 @@
         "PLUM_16": "#51443F",
         "PLUM_23": "#3A2E27"
     },
+    "plus": {
+        "version": "0",
+        "iconpack": "rosiecord-plumpy"
+    },
     "spec": 2
 }
