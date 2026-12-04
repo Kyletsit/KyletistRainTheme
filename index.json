@@ -1,0 +1,155 @@
+{
+    "name": "M3",
+    "description": "My material you theme",
+    "authors": [
+        {
+            "name": "Kyle'tsit",
+            "id": "647930948880564264"
+        }
+    ],
+    "semanticColors": {
+        "HEADER_PRIMARY": [
+            "#FDFCFF"
+        ],
+        "HEADER_SECONDARY": [
+            "#9D8E85"
+        ],
+        "TEXT_NORMAL": [
+            "#FDFCFF"
+        ],
+        "TEXT_MUTED": [
+            "#B6A89F"
+        ],
+        "MOBILE_TEXT_HEADING_PRIMARY": [
+            "#FDFCFF"
+        ],
+        "INTERACTIVE_HOVER": [
+            "#4F2501"
+        ],
+        "INTERACTIVE_ACTIVE": [
+            "#FFB681"
+        ],
+        "INTERACTIVE_MUTED": [
+            "#9D8E85"
+        ],
+        "BACKGROUND_PRIMARY": [
+            "#221B12"
+        ],
+        "BACKGROUND_SECONDARY": [
+            "#392F27"
+        ],
+        "BACKGROUND_SECONDARY_ALT": [
+            "#3A2E27"
+        ],
+        "BACKGROUND_SURFACE_HIGH": [
+            "#51443F"
+        ],
+        "CARD_BACKGROUND_DEFAULT": [
+            "#392F27"
+        ],
+        "BACKGROUND_TERTIARY": [
+            "#3A2E27"
+        ],
+        "BACKGROUND_ACCENT": [
+            "#2F330B"
+        ],
+        "BACKGROUND_FLOATING": [
+            "#392F27"
+        ],
+        "BACKGROUND_MOBILE_PRIMARY": [
+            "#020202"
+        ],
+        "BACKGROUND_MOBILE_SECONDARY": [
+            "#221B12"
+        ],
+        "BACKGROUND_NESTED_FLOATING": [
+            "#3A2E27"
+        ],
+        "BACKGROUND_MESSAGE_HOVER": [
+            "#51443F"
+        ],
+        "BACKGROUND_MODIFIER_HOVER": [
+            "#51443F"
+        ],
+        "BACKGROUND_MODIFIER_ACTIVE": [
+            "#685B54"
+        ],
+        "BACKGROUND_MODIFIER_SELECTED": [
+            "#2F330B"
+        ],
+        "BACKGROUND_MODIFIER_ACCENT": [
+            "#4F2501"
+        ],
+        "SCROLLBAR_THIN_THUMB": [
+            "#685B54"
+        ],
+        "SCROLLBAR_THIN_TRACK": [
+            "transparent"
+        ],
+        "SCROLLBAR_AUTO_THUMB": [
+            "#82756E"
+        ],
+        "SCROLLBAR_AUTO_TRACK": [
+            "#392F27"
+        ],
+        "CHANNELTEXTAREA_BACKGROUND": [
+            "#392F27"
+        ],
+        "CHANNELS_DEFAULT": [
+            "#AB8A73"
+        ],
+        "TEXT_LINK": [
+            "#E39A63"
+        ],
+        "TEXT_DANGER": [
+            "#C5804D"
+        ],
+        "KEYBOARD": [
+            "#221B12"
+        ],
+        "BG_BACKDROP": [
+            "#000000B2"
+        ],
+        "REDESIGN_BUTTON_SECONDARY_BACKGROUND": [
+            "#51443F"
+        ],
+        "CHANNEL_ICON": [
+            "#FDFCFF"
+        ],
+        "CHAT_BACKGROUND": [
+            "#221B12"
+        ],
+        "CARD_PRIMARY_BG": [
+            "#392F27"
+        ]
+    },
+    "rawColors": {
+        "PRIMARY_500": "#A76937",
+        "PRIMARY_100": "#FEFBFF",
+        "PRIMARY_200": "#FFDDC4",
+        "PRIMARY_300": "#E39A63",
+        "PRIMARY_360": "#C5804D",
+        "PRIMARY_400": "#C5804D",
+        "PRIMARY_600": "#221B12",
+        "PRIMARY_630": "#221B12",
+        "PRIMARY_660": "#392F27",
+        "PRIMARY_700": "#392F27",
+        "PRIMARY_800": "#392F27",
+        "BLACK_500": "#000000B2",
+        "BRAND_260": "#E39A63",
+        "BRAND_360": "#FFB681",
+        "BRAND_500": "#C5804D",
+        "BRAND_560": "#A76937",
+        "YELLOW_300": "#ABAF7B",
+        "GREEN_600": "#5E6134",
+        "RED_400": "#C5804D",
+        "WHITE_500": "#FDFCFF",
+        "GREEN_360": "#909363",
+        "PLUM_20": "#221B12",
+        "PLUM_17": "#392F27",
+        "PLUM_13": "#392F27",
+        "PLUM_16": "#51443F",
+        "PLUM_23": "#3A2E27"
+    },
+    "spec": 2
+}
